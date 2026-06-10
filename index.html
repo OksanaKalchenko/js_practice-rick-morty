@@ -3,10 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/styles.css" />
-    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Rick & Morty</title>
   </head>
-  <body>
+  <body class="page">
+    <h1 class="title">Поиск Rick & Morty</h1>
+    <form class="form">
+      <input type="text" class="form__input" placeholder="Введите имя..." />
+    </form>
+    <div class="pagination">
+      <button class="pagination__button" id="prevBtn" disabled>Назад</button>
+      <span class="pagination__info no_visible" id="pageInfo"
+        >Страница 1 из ?</span
+      >
+      <button class="pagination__button" id="nextBtn" disabled>Вперёд</button>
+    </div>
+
+    <div class="loading no_visible">Загрузка...</div>
+
+    <div class="container"></div>
+    <pre class="character-json"></pre>
+
+    <div class="error no_visible"></div>
     <script src="./index.js"></script>
   </body>
 </html>
